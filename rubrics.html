@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rubrics</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --dark-matcha: #0f1f17;
+  --matcha: #6fa67a;
+  --light-matcha: #9fd3a5;
+  --glass: rgba(255,255,255,0.08);
+  --white: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg,#000,#1b392a,#193024,#000);
+  background-size: 400% 400%;
+  animation: gradientMove 18s ease infinite;
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+/* NAVBAR (COPIED FROM HEINZ.HTML) */
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  z-index: 100;
+}
+
+nav h1 {
+  background: linear-gradient(90deg, #6fa67a, #9fd3a5);
+ 
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav a {
+  margin-left: 30px;
+  color: var(--white);
+  text-decoration: none;
+  padding: 8px 12px;
+  transition: color .3s;
+}
+
+nav a:hover {
+  color: var(--matcha);
+}
+
+/* CONTENT */
+section {
+  padding: 140px 8% 100px;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: var(--light-matcha);
+}
+
+/* RUBRIC TABLE */
+.rubric {
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 30px;
+  overflow-x: auto;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+}
+
+th, td {
+  border: 1px solid rgba(255,255,255,0.15);
+  padding: 16px;
+  vertical-align: top;
+}
+
+th {
+  background: rgba(111,166,122,0.25);
+  color: var(--light-matcha);
+  text-align: center;
+}
+
+td:first-child {
+  font-weight: 600;
+  color: var(--light-matcha);
+  width: 200px;
+}
+
+.score {
+  text-align: center;
+  font-weight: 600;
+  color: var(--matcha);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>My Portfolio.</h1>
+  <ul>
+    <li><a href="index.html#home">Home</a></li>
+    <li><a href="index.html#documents">Documents</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section>
+  <h2>Performance Rubric</h2>
+
+  <div class="rubric">
+    <table>
+      <tr>
+        <th>Criteria</th>
+        <th>4 (Excellent)</th>
+        <th>3 (Proficient)</th>
+        <th>2 (Developing)</th>
+        <th>1 (Needs Improvement)</th>
+        <th>Total</th>
+      </tr>
+
+      <tr>
+        <td>Line Fidelity</td>
+        <td>Lines read exactly as written.</td>
+        <td>Minor deviations.</td>
+        <td>Several changes, meaning retained.</td>
+        <td>Major changes or added dialogue.</td>
+        <td class="score">/4</td>
+      </tr>
+
+      <tr>
+        <td>Tone / Action Execution</td>
+        <td>Perfect and clearly recognizable.</td>
+        <td>Well executed.</td>
+        <td>Inconsistent or unclear.</td>
+        <td>Ignored or inappropriate tone.</td>
+        <td class="score">/4</td>
+      </tr>
+
+      <tr>
+        <td>Pacing & Delivery</td>
+        <td>Smooth, deliberate pace.</td>
+        <td>Clear and appropriate.</td>
+        <td>Too fast or too slow.</td>
+        <td>Mumbled or unclear.</td>
+        <td class="score">/4</td>
+      </tr>
+
+      <tr>
+        <td>Adherence to Constraint</td>
+        <td>Fully maintained required action.</td>
+        <td>Minor lapses.</td>
+        <td>Occasional lapses.</td>
+        <td>Clearly violated instruction.</td>
+        <td class="score">/4</td>
+      </tr>
+
+      <tr>
+        <td>Teamwork / Readiness</td>
+        <td>Performed promptly.</td>
+        <td>Quick preparation.</td>
+        <td>Delayed or false start.</td>
+        <td>Unprepared.</td>
+        <td class="score">/4</td>
+      </tr>
+    </table>
+  </div>
+</section>
+
+</body>
+</html>

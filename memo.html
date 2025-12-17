@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>MOM | My Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+
+<style>
+:root {
+  --dark-matcha: #0f1f17;
+  --matcha: #6fa67a;
+  --light-matcha: #9fd3a5;
+  --white: #ffffff;
+  --glass: rgba(255,255,255,0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(120deg,#000,#1b392a,#193024,#000);
+  background-size: 400% 400%;
+  animation: gradientMove 18s ease infinite;
+  color: var(--white);
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  z-index: 100;
+}
+
+nav h1 {
+  background: linear-gradient(90deg, #6fa67a, #9fd3a5);
+  
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  font-size: 1.8rem;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  align-items: center;
+}
+
+nav a {
+  margin-left: 30px;
+  color: var(--white);
+  text-decoration: none;
+  transition: color .3s;
+  padding: 8px 12px;
+}
+
+nav a:hover {
+  color: var(--matcha);
+}
+
+/* CONTENT */
+.main {
+  padding: 140px 8% 60px;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 40px;
+}
+
+.pdf-container {
+  width: 100%;
+  height: 80vh;
+  background: var(--glass);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.12);
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(111,166,122,.35);
+}
+
+.pdf-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+footer {
+  text-align: center;
+  padding: 40px;
+  color: #b8d8c0;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <h1>My Portfolio.</h1>
+  <ul>
+    <li><a href="index.html#home">Home</a></li>
+    <li><a href="index.html#documents">Documents</a></li>
+    <li><a href="index.html#about">About</a></li>
+    <li><a href="index.html#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<main class="main">
+  <h2 class="page-title">MEMO</h2>
+
+  <div class="pdf-container">
+    <!-- Replace MOM.pdf path if needed -->
+    <iframe src="MEMO.pdf"></iframe>
+  </div>
+</main>
+
+<footer>
+© 2025 • Heinz Kirby
+</footer>
+
+</body>
+</html>
